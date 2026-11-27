@@ -1639,7 +1639,7 @@ static void CG_RegisterGraphics( void ) {
 		}
 	}
 
-	if ( cgs.gametype == GT_CTF || cgs.gametype == GT_CTY || cg_buildScript.integer ) {
+	if ( cgs.gametype == GT_CTF || cgs.gametype == GT_CTY || cg_buildScript.integer || qtrue ) {
 		if (cg_buildScript.integer)
 		{
 			trap_R_RegisterModel( "models/flags/r_flag.md3" );
