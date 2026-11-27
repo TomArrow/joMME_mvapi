@@ -1626,6 +1626,8 @@ extern	vmCvar_t		cg_simpleItems;
 extern	vmCvar_t		cg_fov;
 extern	vmCvar_t		cg_zoomFov;
 
+extern	vmCvar_t		cg_drawPowerUpIcons;
+
 extern	vmCvar_t		cg_swingAngles;
 
 extern	vmCvar_t		cg_oldPainSounds;

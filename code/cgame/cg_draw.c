@@ -2133,7 +2133,9 @@ static void CG_DrawUpperRight( void ) {
 
 	y = CG_DrawMiniScoreboard ( y );
 
-	CG_DrawPowerupIcons(y);
+	if (cg_drawPowerUpIcons.integer) {
+		CG_DrawPowerupIcons(y);
+	}
 }
 
 /*
